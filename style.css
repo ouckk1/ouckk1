@@ -206,8 +206,9 @@ footer {
 
 /* サイドバーの写真とキャプション */
 .sidebar-photo {
-  margin: 28px 0 0;
+  margin: 27px 0 0;
 }
+
 
 .sidebar-photo img {
   display: block;
