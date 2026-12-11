@@ -135,7 +135,8 @@ footer {
 
 /* Contents リスト */
 .contents-list {
-  padding-left: 20px;
+  padding-left: 0px;
+  list-style: none; 
 }
 
 .contents-list li {
@@ -189,7 +190,8 @@ footer {
 }
 
 .works-list {
-  padding-left: 20px;
+  padding-left: 0px;
+  list-style: none; 
 }
 
 .works-list li {
