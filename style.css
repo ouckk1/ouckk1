@@ -79,7 +79,6 @@ strong {
 header {
   width: 270px;
   float: left;
-  position: fixed;
 }
 
 .tagline {
@@ -103,10 +102,11 @@ section {
 footer {
   width: 270px;
   float: left;
-  position: fixed;
-  bottom: 50px;
+  clear: left;
+  margin-top: 24px;
   color: #999999;
 }
+
 
 /* About セクション */
 .profile-block {
