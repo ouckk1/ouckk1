@@ -212,7 +212,7 @@ footer {
 .sidebar-photo img {
   display: block;
   width: 400px;
-  max-width: 150%;
+  max-width: 250%;
   height: auto;
   border-radius: 2px;
 }
