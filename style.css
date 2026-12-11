@@ -206,13 +206,13 @@ footer {
 
 /* サイドバーの写真とキャプション */
 .sidebar-photo {
-  margin: 200px 0 0;
+  margin: 300px 0 0;
 }
 
 .sidebar-photo img {
   display: block;
   width: 400px;
-  max-width: 100%;
+  max-width: 150%;
   height: auto;
   border-radius: 2px;
 }
