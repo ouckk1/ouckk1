@@ -271,3 +271,29 @@ footer {
   color: #595959;
 }
 
+.timeline-label {
+  margin: 10px 0 4px !important;
+  font-size: 12.5px !important;
+  font-weight: 700;
+  color: #494949 !important;
+}
+
+.timeline-list {
+  margin: 0 0 12px;
+  padding-left: 16px;
+  font-size: 13.5px;
+  color: #595959;
+}
+
+.timeline-list li {
+  margin-bottom: 6px;
+}
+
+.timeline-list li:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-subtopic {
+  margin-top: 18px;
+}
+
