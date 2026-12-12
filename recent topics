@@ -1,3 +1,51 @@
-<p>
-coming soon
-</p>
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recent Topics | kouichiro’s work</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrapper">
+    <header>
+      <h1>kouichiro’s work</h1>
+      <p class="tagline">Eine empirische Wissenschaft vermag niemanden zu lehren, was er soll.</p>
+      <p class="back-link"><a href="index.html">&larr; Back to Home</a></p>
+    </header>
+
+    <section>
+      <h2>Recent Topics</h2>
+
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2026.12</div>
+          <div class="timeline-content">
+            <strong>進行中のプロジェクト・トピックのタイトル</strong>
+            <p>
+              現在取り組んでいる研究テーマや読書会、執筆中のノートなどの進捗メモを書きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-date">2026.10</div>
+          <div class="timeline-content">
+            <strong>過去のトピック例</strong>
+            <p>
+              ゼミ発表の準備や、関心のある論文・書籍についての短い記録などを残せます。関連ページがあれば <a href="works.html">Works</a> へリンクすることもできます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p><small>&copy; Kouichiro Sato</small></p>
+    </footer>
+  </div>
+</body>
+</html>
